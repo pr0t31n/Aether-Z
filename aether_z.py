@@ -1,5 +1,6 @@
-#!/usr/bin/env python3
-"""
+#!/bin/sh
+# -*- mode: python -*-
+""""exec /opt/pr0t31n/shared/pr0t31n-run "$0" "$@" #
 Aether-Z — ZigBee / IEEE 802.15.4 Penetration Test Orchestrator
 ================================================================
 Orchestrates multi-phase ZigBee security assessments via:
