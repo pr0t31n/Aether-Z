@@ -24,6 +24,8 @@ Usage:
 """
 from __future__ import annotations
 
+from pathlib import Path  # needed by VERSION below (the main import block is further down)
+
 VERSION = Path(__file__).resolve().parent.joinpath("VERSION").read_text().strip()
 
 import argparse
